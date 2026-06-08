@@ -1,0 +1,2 @@
+# AUCTION
+Every day phase, a random item will be offered in the auction chat. Players can type their bids into the chat. Please ensure that your bid is at least 1 coin greater than the previous bid, and that you can actually afford your bid. At phase change, if there are no more bids, the highest valid bid wins the item.
